@@ -1,0 +1,12 @@
+{
+    "fiche_fr": {
+        "nom_entreprise": "Ambulances Ser",
+        "matricule_fiscal": "DEMO012345",
+        "adresse": "16 rue krita ,bengo"
+    },
+    "fiche_ar": {
+        "nom_entreprise": "إسعاف الغيمة التجريبية",
+        "matricule_fiscal": "DEMO004218",
+        "adresse": "5 نهج الخيال. مدينة المثال"
+    }
+}
